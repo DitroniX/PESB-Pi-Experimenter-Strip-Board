@@ -54,29 +54,25 @@ Check the DitroniX website for PESB Zero boards, kit options and compatible acce
 
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
-## **Further Information**
+## Further information
 
-Additional information, and other technical details on this project, may be found in the related repository pages.
+| Project resources | Community and support |
+| --- | --- |
+| [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Discussions](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/discussions) for questions and feedback |
+| [Project wiki](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/wiki) for setup and technical guidance | [Issues](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/issues) for bug reports and fixes |
+|  | [Contact DitroniX](https://ditronix.net/contact/) |
+|  | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
-**Repository Folders**
+[Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
- - **Code** *(Code examples for Arduino  IDE, Raspberry Pi and PlatformIO)*
- -  **Datasheets and Information** *(Component Datasheets, Schematics, Board Layouts, Photos, Technical Documentation)*
- - **Certification** *(Related Repository Project or Part, Certification Information)*
+**Dave Williams · Maidstone, UK**
 
-**Repository Tabs**
+Electronics engineer, software developer, R&D support, RF engineering, product certification and testing, and STEM ambassador.
 
- - **Wiki** *(Related Repository Wiki pages and Technical User Information)*
- - **Discussions** *(Related Repository User Discussion Forum)*
- - **Issues** *(Related Repository Technical Issues and Fixes)*
+## STEM
 
-***
+**Supporting [STEM Learning](https://www.stem.org.uk/)**
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
+Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
