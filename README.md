@@ -59,7 +59,7 @@ Check the DitroniX website for PESB Zero boards, kit options and compatible acce
 | Project resources | Community and support |
 | --- | --- |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Discussions](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/discussions) for questions and feedback |
-| [Project wiki](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/wiki) for setup and technical guidance | [Issues](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/issues) for bug reports and fixes |
+| [Project wiki](https://ditronix.github.io/projects/pesb/) for setup and technical guidance | [Issues](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/issues) for bug reports and fixes |
 |  | [Contact DitroniX](https://ditronix.net/contact/) |
 |  | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
