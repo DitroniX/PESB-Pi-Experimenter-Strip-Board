@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1700" viewBox="0 0 2400 1700"><title>PESB passive circuit overview</title><g font-family="Segoe UI,Arial,sans-serif"><rect x="0" y="0" width="2400" height="1700" rx="20" fill="#F4F6FB" stroke="none"/>
+<rect x="55" y="35" width="2290" height="125" rx="20" fill="#241B41" stroke="none"/>
+<text x="90" y="94" font-size="44" font-weight="800" fill="#fff">DitroniX</text>
+<text x="360" y="90" font-size="38" font-weight="700" fill="#fff">PESB | Devices and interfaces</text>
+<text x="362" y="130" font-size="23" font-weight="400" fill="#D6D0E5">Passive circuit overview · schematic 1.2504.102</text>
+<rect x="100" y="400" width="640" height="400" rx="20" fill="#fff" stroke="#684B91"/>
+<text x="135" y="470" font-size="33" font-weight="700" fill="#241B41">External Raspberry Pi</text>
+<text x="135" y="550" font-size="26" font-weight="400" fill="#596579">The host provides GPIO, I²C, SPI, UART,</text>
+<text x="135" y="588" font-size="26" font-weight="400" fill="#596579">and power.</text>
+<text x="135" y="660" font-size="26" font-weight="400" fill="#596579">No processor or active peripheral is</text>
+<text x="135" y="698" font-size="26" font-weight="400" fill="#596579">fitted to PESB.</text>
+<path d="M740 600h125l-20 -12m20 12l-20 12" fill="none" stroke="#2864C4" stroke-width="5"/>
+<rect x="880" y="400" width="640" height="400" rx="20" fill="#fff" stroke="#2864C4"/>
+<text x="915" y="470" font-size="33" font-weight="700" fill="#241B41">Pi header and breakout</text>
+<text x="915" y="550" font-size="26" font-weight="400" fill="#596579">PCB1 header with breakout pads</text>
+<text x="915" y="588" font-size="26" font-weight="400" fill="#596579">PH162–PH189.</text>
+<text x="915" y="660" font-size="26" font-weight="400" fill="#596579">Connections include GPIO and host</text>
+<text x="915" y="698" font-size="26" font-weight="400" fill="#596579">communication buses.</text>
+<path d="M1520 600h125l-20 -12m20 12l-20 12" fill="none" stroke="#2864C4" stroke-width="5"/>
+<rect x="1660" y="400" width="640" height="400" rx="20" fill="#fff" stroke="#087F80"/>
+<text x="1695" y="470" font-size="33" font-weight="700" fill="#241B41">User prototyping area</text>
+<text x="1695" y="550" font-size="26" font-weight="400" fill="#596579">PH1–PH160 provide supply rails and</text>
+<text x="1695" y="588" font-size="26" font-weight="400" fill="#596579">strip sections.</text>
+<text x="1695" y="660" font-size="26" font-weight="400" fill="#596579">User-added components determine the</text>
+<text x="1695" y="698" font-size="26" font-weight="400" fill="#596579">final circuit.</text>
+<rect x="100" y="980" width="2200" height="380" rx="20" fill="#FFFBF1" stroke="#BC7A16"/>
+<text x="140" y="1045" font-size="34" font-weight="700" fill="#241B41">Power and supporting circuitry</text>
+<text x="140" y="1115" font-size="30" font-weight="400" fill="#241B41">No fitted processor, sensor, driver, or regulator.</text>
+<text x="140" y="1180" font-size="27" font-weight="400" fill="#596579">Host power is distributed through the board header and tracks; there is no onboard regulator.</text>
+<text x="140" y="1250" font-size="27" font-weight="400" fill="#596579">No firmware-addressable sensor, radio, or controller should be inferred from the shared template.</text>
+<text x="105" y="1480" font-size="29" font-weight="600" fill="#241B41">Every packaged part is listed in the accompanying schematic-to-diagram coverage table.</text>
+<text x="105" y="1540" font-size="27" font-weight="400" fill="#596579">Use the full schematic and board track illustrations for exact pin, LED, resistor, and pad connections.</text></g></svg>

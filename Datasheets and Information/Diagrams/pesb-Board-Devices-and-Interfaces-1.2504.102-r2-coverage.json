@@ -1,0 +1,2507 @@
+{
+  "project": "PESB",
+  "revision": "1.2504.102",
+  "source": "PESB STEM SDK 1.2504.102.sch",
+  "sourceSha256": "bec2addd81fdb882f7c10a66ad139e3b5b36c35ed543cffa1b7cad9837eae32f",
+  "sheets": 1,
+  "diagram": "pesb-Board-Devices-and-Interfaces-1.2504.102-r2.svg",
+  "scope": "Functional diagram: named devices plus explicitly grouped supporting components. Supply symbols and drawing frames have no physical package and are excluded.",
+  "parts": [
+    {
+      "reference": "PCB1",
+      "device": "Pi Header",
+      "package": "RPI-ZERO-BASIC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!CE0",
+        "!CE1",
+        "+3V3",
+        "+5V",
+        "GND",
+        "GP0",
+        "GP1",
+        "GP12",
+        "GP13",
+        "GP16",
+        "GP17",
+        "GP18",
+        "GP19",
+        "GP20",
+        "GP21",
+        "GP22",
+        "GP23",
+        "GP24",
+        "GP25",
+        "GP26",
+        "GP27",
+        "GP4",
+        "GP5",
+        "GP6",
+        "MISO",
+        "MOSI",
+        "RXD",
+        "SCL",
+        "SCLK",
+        "SDA",
+        "TXD"
+      ]
+    },
+    {
+      "reference": "PH1",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL1"
+      ]
+    },
+    {
+      "reference": "PH2",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL1"
+      ]
+    },
+    {
+      "reference": "PH3",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL1"
+      ]
+    },
+    {
+      "reference": "PH4",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL1"
+      ]
+    },
+    {
+      "reference": "PH5",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL1"
+      ]
+    },
+    {
+      "reference": "PH6",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH7",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH8",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH9",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH10",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH11",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH12",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH13",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH14",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH15",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH16",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH17",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH18",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH19",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH20",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH21",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH22",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH23",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH24",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH25",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND"
+      ]
+    },
+    {
+      "reference": "PH26",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH27",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH28",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH29",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH30",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH31",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH32",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH33",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH34",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH35",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH36",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH37",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH38",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH39",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH40",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH41",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH42",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH43",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH44",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH45",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+5V"
+      ]
+    },
+    {
+      "reference": "PH46",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH47",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH48",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH49",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH50",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH51",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH52",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH53",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH54",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH55",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH56",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH57",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH58",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH59",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH60",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH61",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH62",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH63",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH64",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH65",
+      "device": "PINHD-1X1-VEROSQ",
+      "package": "1X01_VERO-SQ",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "PH66",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL2"
+      ]
+    },
+    {
+      "reference": "PH67",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL2"
+      ]
+    },
+    {
+      "reference": "PH68",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL2"
+      ]
+    },
+    {
+      "reference": "PH69",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL2"
+      ]
+    },
+    {
+      "reference": "PH70",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL2"
+      ]
+    },
+    {
+      "reference": "PH71",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL3"
+      ]
+    },
+    {
+      "reference": "PH72",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL3"
+      ]
+    },
+    {
+      "reference": "PH73",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL3"
+      ]
+    },
+    {
+      "reference": "PH74",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL3"
+      ]
+    },
+    {
+      "reference": "PH75",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL3"
+      ]
+    },
+    {
+      "reference": "PH76",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL4"
+      ]
+    },
+    {
+      "reference": "PH77",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL4"
+      ]
+    },
+    {
+      "reference": "PH78",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL4"
+      ]
+    },
+    {
+      "reference": "PH79",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL4"
+      ]
+    },
+    {
+      "reference": "PH80",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL4"
+      ]
+    },
+    {
+      "reference": "PH81",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL5"
+      ]
+    },
+    {
+      "reference": "PH82",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL5"
+      ]
+    },
+    {
+      "reference": "PH83",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL5"
+      ]
+    },
+    {
+      "reference": "PH84",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL5"
+      ]
+    },
+    {
+      "reference": "PH85",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL5"
+      ]
+    },
+    {
+      "reference": "PH86",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL6"
+      ]
+    },
+    {
+      "reference": "PH87",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL6"
+      ]
+    },
+    {
+      "reference": "PH88",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL6"
+      ]
+    },
+    {
+      "reference": "PH89",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL6"
+      ]
+    },
+    {
+      "reference": "PH90",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL6"
+      ]
+    },
+    {
+      "reference": "PH91",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL7"
+      ]
+    },
+    {
+      "reference": "PH92",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL7"
+      ]
+    },
+    {
+      "reference": "PH93",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL7"
+      ]
+    },
+    {
+      "reference": "PH94",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL7"
+      ]
+    },
+    {
+      "reference": "PH95",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL7"
+      ]
+    },
+    {
+      "reference": "PH96",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL8"
+      ]
+    },
+    {
+      "reference": "PH97",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL8"
+      ]
+    },
+    {
+      "reference": "PH98",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL8"
+      ]
+    },
+    {
+      "reference": "PH99",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL8"
+      ]
+    },
+    {
+      "reference": "PH100",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL8"
+      ]
+    },
+    {
+      "reference": "PH101",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL9"
+      ]
+    },
+    {
+      "reference": "PH102",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL9"
+      ]
+    },
+    {
+      "reference": "PH103",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL9"
+      ]
+    },
+    {
+      "reference": "PH104",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL9"
+      ]
+    },
+    {
+      "reference": "PH105",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL9"
+      ]
+    },
+    {
+      "reference": "PH106",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL10"
+      ]
+    },
+    {
+      "reference": "PH107",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL10"
+      ]
+    },
+    {
+      "reference": "PH108",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL10"
+      ]
+    },
+    {
+      "reference": "PH109",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL10"
+      ]
+    },
+    {
+      "reference": "PH110",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL10"
+      ]
+    },
+    {
+      "reference": "PH111",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL11"
+      ]
+    },
+    {
+      "reference": "PH112",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL11"
+      ]
+    },
+    {
+      "reference": "PH113",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL11"
+      ]
+    },
+    {
+      "reference": "PH114",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL11"
+      ]
+    },
+    {
+      "reference": "PH115",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL11"
+      ]
+    },
+    {
+      "reference": "PH116",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL12"
+      ]
+    },
+    {
+      "reference": "PH117",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL12"
+      ]
+    },
+    {
+      "reference": "PH118",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL12"
+      ]
+    },
+    {
+      "reference": "PH119",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL12"
+      ]
+    },
+    {
+      "reference": "PH120",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL12"
+      ]
+    },
+    {
+      "reference": "PH121",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL13"
+      ]
+    },
+    {
+      "reference": "PH122",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL13"
+      ]
+    },
+    {
+      "reference": "PH123",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL13"
+      ]
+    },
+    {
+      "reference": "PH124",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL13"
+      ]
+    },
+    {
+      "reference": "PH125",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL13"
+      ]
+    },
+    {
+      "reference": "PH126",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL14"
+      ]
+    },
+    {
+      "reference": "PH127",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL14"
+      ]
+    },
+    {
+      "reference": "PH128",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL14"
+      ]
+    },
+    {
+      "reference": "PH129",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL14"
+      ]
+    },
+    {
+      "reference": "PH130",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL14"
+      ]
+    },
+    {
+      "reference": "PH131",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL15"
+      ]
+    },
+    {
+      "reference": "PH132",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL15"
+      ]
+    },
+    {
+      "reference": "PH133",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL15"
+      ]
+    },
+    {
+      "reference": "PH134",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL15"
+      ]
+    },
+    {
+      "reference": "PH135",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL15"
+      ]
+    },
+    {
+      "reference": "PH136",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL16"
+      ]
+    },
+    {
+      "reference": "PH137",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL16"
+      ]
+    },
+    {
+      "reference": "PH138",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL16"
+      ]
+    },
+    {
+      "reference": "PH139",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL16"
+      ]
+    },
+    {
+      "reference": "PH140",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL16"
+      ]
+    },
+    {
+      "reference": "PH141",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL17"
+      ]
+    },
+    {
+      "reference": "PH142",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL17"
+      ]
+    },
+    {
+      "reference": "PH143",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL17"
+      ]
+    },
+    {
+      "reference": "PH144",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL17"
+      ]
+    },
+    {
+      "reference": "PH145",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL17"
+      ]
+    },
+    {
+      "reference": "PH146",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL18"
+      ]
+    },
+    {
+      "reference": "PH147",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL18"
+      ]
+    },
+    {
+      "reference": "PH148",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL18"
+      ]
+    },
+    {
+      "reference": "PH149",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL18"
+      ]
+    },
+    {
+      "reference": "PH150",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL18"
+      ]
+    },
+    {
+      "reference": "PH151",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL19"
+      ]
+    },
+    {
+      "reference": "PH152",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL19"
+      ]
+    },
+    {
+      "reference": "PH153",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL19"
+      ]
+    },
+    {
+      "reference": "PH154",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL19"
+      ]
+    },
+    {
+      "reference": "PH155",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL19"
+      ]
+    },
+    {
+      "reference": "PH156",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL20"
+      ]
+    },
+    {
+      "reference": "PH157",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL20"
+      ]
+    },
+    {
+      "reference": "PH158",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL20"
+      ]
+    },
+    {
+      "reference": "PH159",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL20"
+      ]
+    },
+    {
+      "reference": "PH160",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SL20"
+      ]
+    },
+    {
+      "reference": "PH162",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP4"
+      ]
+    },
+    {
+      "reference": "PH163",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP17"
+      ]
+    },
+    {
+      "reference": "PH164",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP18"
+      ]
+    },
+    {
+      "reference": "PH165",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP27"
+      ]
+    },
+    {
+      "reference": "PH166",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP22"
+      ]
+    },
+    {
+      "reference": "PH167",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP23"
+      ]
+    },
+    {
+      "reference": "PH168",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP24"
+      ]
+    },
+    {
+      "reference": "PH169",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP25"
+      ]
+    },
+    {
+      "reference": "PH170",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP0"
+      ]
+    },
+    {
+      "reference": "PH171",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP1"
+      ]
+    },
+    {
+      "reference": "PH172",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP5"
+      ]
+    },
+    {
+      "reference": "PH173",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP6"
+      ]
+    },
+    {
+      "reference": "PH174",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP12"
+      ]
+    },
+    {
+      "reference": "PH175",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP13"
+      ]
+    },
+    {
+      "reference": "PH176",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP19"
+      ]
+    },
+    {
+      "reference": "PH177",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP16"
+      ]
+    },
+    {
+      "reference": "PH178",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP26"
+      ]
+    },
+    {
+      "reference": "PH179",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP20"
+      ]
+    },
+    {
+      "reference": "PH180",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP21"
+      ]
+    },
+    {
+      "reference": "PH181",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "MISO"
+      ]
+    },
+    {
+      "reference": "PH182",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "MOSI"
+      ]
+    },
+    {
+      "reference": "PH183",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SCLK"
+      ]
+    },
+    {
+      "reference": "PH184",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!CE0"
+      ]
+    },
+    {
+      "reference": "PH185",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!CE1"
+      ]
+    },
+    {
+      "reference": "PH186",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "TXD"
+      ]
+    },
+    {
+      "reference": "PH187",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "RXD"
+      ]
+    },
+    {
+      "reference": "PH188",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SDA"
+      ]
+    },
+    {
+      "reference": "PH189",
+      "device": "PINHD-1X1-VERO",
+      "package": "1X01_VERO",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "SCL"
+      ]
+    }
+  ],
+  "excludedDrawingSymbols": [
+    "PGEZ_PCA9671_GPIO_EXPANDER_ZERO",
+    "P+7",
+    "GND1",
+    "P+1",
+    "P+3",
+    "P+5",
+    "GND2"
+  ]
+}
