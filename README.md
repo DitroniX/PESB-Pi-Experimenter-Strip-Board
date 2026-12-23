@@ -1,5 +1,11 @@
 **PESB Zero (Raspberry Pi Experimenter Strip Board)**
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/pesb/) · [Files and documents](https://docs.ditronix.net/code/PESB-Pi-Experimenter-Strip-Board/) · [Board devices](https://docs.ditronix.net/projects/pesb/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pesb/Schematic-Diagrams)
+<!-- /ditronix-guide-links -->
+
 New for May 2025 - In Stock
 
 ![PESB Zero Kit](https://github.com/DitroniX/PESB-Pi-Experimenter-Strip-Board/blob/main/Datasheets%20and%20Information/PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Kit.jpg)
