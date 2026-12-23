@@ -41,3 +41,19 @@ This folder contains applicable datasheets and design information.
 ---
 
 DitroniX · STEM technology for the community · PESB
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="PESB%20Pi%20Experimenter%20Strip%20Board%20Overview.png" alt="PESB Pi Experimenter Strip Board Overview" width="180" loading="lazy">](PESB%20Pi%20Experimenter%20Strip%20Board%20Overview.png)<br>[PESB Pi Experimenter Strip Board Overview.png](PESB%20Pi%20Experimenter%20Strip%20Board%20Overview.png) | [<img src="PESB%20Zero%20-%203D%20Btm%20Angled.png" alt="PESB Zero - 3D Btm Angled" width="180" loading="lazy">](PESB%20Zero%20-%203D%20Btm%20Angled.png)<br>[PESB Zero - 3D Btm Angled.png](PESB%20Zero%20-%203D%20Btm%20Angled.png) | [<img src="PESB%20Zero%20-%203D%20Top%20Angled.png" alt="PESB Zero - 3D Top Angled" width="180" loading="lazy">](PESB%20Zero%20-%203D%20Top%20Angled.png)<br>[PESB Zero - 3D Top Angled.png](PESB%20Zero%20-%203D%20Top%20Angled.png) |
+| [<img src="PESB%20Zero%20-%20Btm%20Tracks.png" alt="PESB Zero - Btm Tracks" width="180" loading="lazy">](PESB%20Zero%20-%20Btm%20Tracks.png)<br>[PESB Zero - Btm Tracks.png](PESB%20Zero%20-%20Btm%20Tracks.png) | [<img src="PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20ESPuno%20Pi%20Zero%20Header.jpg" alt="PESB Zero Pi GPIO Experimenter Strip Board ESPuno Pi Zero Header" width="180" loading="lazy">](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20ESPuno%20Pi%20Zero%20Header.jpg)<br>[PESB Zero Pi GPIO Experimenter Strip Board ESPuno Pi Zero Header.jpg](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20ESPuno%20Pi%20Zero%20Header.jpg) | [<img src="PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Example.jpg" alt="PESB Zero Pi GPIO Experimenter Strip Board Example" width="180" loading="lazy">](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Example.jpg)<br>[PESB Zero Pi GPIO Experimenter Strip Board Example.jpg](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Example.jpg) |
+| [<img src="PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Kit.jpg" alt="PESB Zero Pi GPIO Experimenter Strip Board Kit" width="180" loading="lazy">](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Kit.jpg)<br>[PESB Zero Pi GPIO Experimenter Strip Board Kit.jpg](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20Kit.jpg) | [<img src="PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20ESPuno%20Pi%20Zero.jpg" alt="PESB Zero Pi GPIO Experimenter Strip Board on ESPuno Pi Zero" width="180" loading="lazy">](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20ESPuno%20Pi%20Zero.jpg)<br>[PESB Zero Pi GPIO Experimenter Strip Board on ESPuno Pi Zero.jpg](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20ESPuno%20Pi%20Zero.jpg) | [<img src="PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20Raspberry%20Pi.jpg" alt="PESB Zero Pi GPIO Experimenter Strip Board on Raspberry Pi" width="180" loading="lazy">](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20Raspberry%20Pi.jpg)<br>[PESB Zero Pi GPIO Experimenter Strip Board on Raspberry Pi.jpg](PESB%20Zero%20Pi%20GPIO%20Experimenter%20Strip%20Board%20on%20Raspberry%20Pi.jpg) |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
