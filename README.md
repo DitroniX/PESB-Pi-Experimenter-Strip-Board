@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/pesb/) · [Files and documents](https://docs.ditronix.net/code/PESB-Pi-Experimenter-Strip-Board/) · [Board devices](https://docs.ditronix.net/projects/pesb/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pesb/Schematic-Diagrams)
+[Project overview](https://docs.ditronix.net/projects/pesb/) · [Files and documents](https://docs.ditronix.net/code/PESB-Pi-Experimenter-Strip-Board/) · [Board devices](https://docs.ditronix.net/projects/pesb/Board-Devices-and-Functions) · [Schematics](https://docs.ditronix.net/projects/pesb/Schematic-Diagrams) · [Board updates](https://docs.ditronix.net/projects/pesb/Updates)
 <!-- /ditronix-guide-links -->
 
 New for May 2025 - In Stock
